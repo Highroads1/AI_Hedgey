@@ -1829,3 +1829,24 @@ This markdown table provides a clear and concise overview of the current perform
 
 **Note:** The Martingale Scaling Strategy's significant divergence from the leading strategy suggests that it may be experiencing higher volatility or risks compared to the other strategies. This could be due to factors such as increased drawdowns or poor risk management.
 ---
+
+## Audit Run: 2026-12-01 16:07:16
+```markdown
+# Strategy Performance Leaderboard
+
+| Strategy Name                  | Current Net Value |
+|--------------------------------|-------------------|
+| Vanilla 1% Strategy              | $1073.11           |
+| Kelly Criterion Strategy       | $1060.46           |
+| Martingale Scaling Strategy    | $1029.99           |
+
+# Performance Observations
+
+- **Vanilla 1% Strategy** is currently leading with a net value of $1073.11.
+- **Martingale Scaling Strategy** shows the largest divergence from the leading strategy, with a net value of $1029.99, which is $43.12 lower than the Vanilla 1% Strategy.
+```
+
+**Risk Highlights:**
+- The **Martingale Scaling Strategy** is at risk of further divergence if it continues to underperform relative to the other strategies. The significant gap between its net value and the leading strategy suggests potential issues with risk management or strategy effectiveness.
+- The **Kelly Criterion Strategy** is performing well but is slightly behind the Vanilla 1% Strategy. It is crucial to monitor its performance closely to ensure it does not fall behind due to any unforeseen circumstances.
+---
