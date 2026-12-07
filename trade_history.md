@@ -923,3 +923,12 @@ Raw Reasoning Result: LLY 15.00
 
 ## Session Log [KELLY]: 2026-12-04 16:39:20.092190
 Raw Reasoning Result: 'LLY 21.14'
+
+## Session Log [VANILLA]: 2026-12-07 16:05:59.460366
+Raw Reasoning Result: LLY 1.05
+
+## Session Log [MARTINGALE]: 2026-12-07 16:06:48.408932
+Raw Reasoning Result: LLY 10.00
+
+## Session Log [KELLY]: 2026-12-07 16:07:32.669180
+Raw Reasoning Result: LLY 49.81
