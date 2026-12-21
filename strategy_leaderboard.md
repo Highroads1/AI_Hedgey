@@ -2087,3 +2087,23 @@ This markdown table provides a clear and concise overview of the current perform
 **Massive Divergences or Risks:**
 - There are no significant divergences or risks noted in the provided data. All strategies are performing within a relatively tight range, indicating consistent and stable performance.
 ---
+
+## Audit Run: 2026-12-21 16:08:03
+```markdown
+# Strategy Performance Leaderboard
+
+| Strategy Name                | Current Net Value |
+|------------------------------|-------------------|
+| Vanilla 1% Strategy            | $1067.10           |
+| Martingale Scaling Strategy  | $1023.88           |
+| Kelly Criterion Strategy     | $1019.46           |
+
+# Performance Observations
+
+- **Vanilla 1% Strategy** is currently leading with a net value of $1067.10.
+- **Martingale Scaling Strategy** and **Kelly Criterion Strategy** are closely following with net values of $1023.88 and $1019.46, respectively.
+```
+
+**Massive Divergences or Risks:**
+- No significant divergences or risks are observed in the provided data. All strategies are performing within a relatively close range, indicating consistent and stable performance.
+---
